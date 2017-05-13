@@ -7,7 +7,7 @@
 
 ## 
 
-1. 
+1. 必要なパッケージをインストールする
 ```
 yum -y install flex bison mysql mysql-server mysql-bench mysql-devel php php-mbstring php-devel php-mysql php-pear gcc pcre-devel php-gd gd glib2-devel gcc-c++ libpcap-devel libpcap libnet libnet-devel curl-devel expat-devel gettext-devel openssl-devel zlib-devel perl-ExtUtils-MakeMaker
 ```
