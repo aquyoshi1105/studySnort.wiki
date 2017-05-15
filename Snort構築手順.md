@@ -5,6 +5,9 @@
 * CentOS 6.9 
 * 使用iso : CentOS-6.8-x86_64-bin-DVD1,DVD2
 
+## 公式ドキュメント
+* https://s3.amazonaws.com/snort-org-site/production/document_files/files/000/000/091/original/snort-centos6x-7x-298x.pdf?AWSAccessKeyId=AKIAIXACIED2SPMSC7GA&Expires=1494835508&Signature=2slPn%2Fw82hfK4UoCfmSskKWM7OI%3D
+
 ## 
 
 1. 必要なパッケージをインストールする
