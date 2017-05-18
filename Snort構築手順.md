@@ -38,7 +38,10 @@ yum -y install flex bison mysql mysql-server mysql-bench mysql-devel php php-mbs
 # ldconfig –v /usr/local/lib
 
 # tar xf snortrules-snapshot-2990.tar.gz
-# cp ./etc/* /etc/snort (全て上書きコピー)
+# cp ./etc/* /etc/snort (snort.conf以外を全て上書きコピー)
+
+※ snort.confは後で元に戻しておくこと！
+
 # vim /etc/snort/snort.conf (以下のように変更)
 104 var RULE_PATH ./rules
 105 var SO_RULE_PATH ./so_rules
